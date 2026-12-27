@@ -1,0 +1,33 @@
+{
+  "item": {
+    "id": "979836173000",
+    "restype": "watchface",
+    "name": "镜流 · 液态玻璃",
+    "description": "为小米手环 10 Pro（336×480）打造的 12 时段时间感知表盘。液态玻璃大数字铺满画面，下半截沉入山脊之后；12 套天色（破晓→日出→晨光→晴昼→正午→午后→斜阳→日落→暮色→夜幕→深夜→月夜）随一天流转，底部磨砂玻璃栏随景取色，左侧活力圆环、右侧秒表按钮，心率 / 日期 / 星期实时读取设备数据。另附纯黑极简息屏，日期与灰玻璃大字一目了然。",
+    "preview": [
+      "media/preview_1.png",
+      "media/preview_2.png",
+      "media/preview_3.png",
+      "media/preview_4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "hz12863",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/jingliu_liquidglass_10pro_v1.0.0.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
