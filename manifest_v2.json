@@ -27,7 +27,5 @@
       "versionCode": 65536
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }
